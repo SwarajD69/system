@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual environment
+venv/
+env/
+*.env
+
+# Flask instance folder
+instance/
+
+# VSCode
+.vscode/
+
+# Mac/Linux
+.DS_Store
